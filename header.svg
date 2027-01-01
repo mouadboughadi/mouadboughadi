@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="242" viewBox="0 0 1100 242">
+<title>Mouad Boughadi | Data engineering and real-time systems</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091829"/><stop offset="1" stop-color="#10344a"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#95e6eb" opacity=".25"/></pattern>
+</defs>
+<rect width="1100" height="242" rx="16" fill="url(#bg)"/>
+<path fill="url(#grid)" d="M635 0H1090V242H635Z"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="52" y="65" font-size="15" font-weight="bold" fill="#60e6cd" letter-spacing="4">DATA ENGINEERING</text>
+<text x="48" y="139" font-size="58" font-weight="bold" fill="#f5fbff">Mouad Boughadi</text>
+<text x="52" y="188" font-size="23" fill="#bdd2e3">Python &#183; Real-time systems &#183; Data visualization</text>
+</g>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<path stroke="#58adff" d="M656 158H723L780 102H874L923 151H1000L1097 54"/>
+<path stroke="#60e6cd" d="M656 125H712L781 194H858L998 54H1097"/>
+<path stroke="#efa954" d="M656 90H708L765 33H851L1004 186H1097"/>
+</g>
+<g fill="#10344a" stroke-width="4"><circle cx="780" cy="102" r="7" stroke="#58adff"/><circle cx="858" cy="194" r="7" stroke="#60e6cd"/><circle cx="851" cy="33" r="7" stroke="#efa954"/></g>
+</svg>
